@@ -1,0 +1,90 @@
+/* CABEÇALHO */
+
+header {
+  background: var(--green);
+  color: #fff;
+  border-radius: 0 0 50% 50%/0 0 28px 28px;
+  padding: 18px 20px 30px;
+}
+
+.bar {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--yellow);
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+}
+
+.brand h1 {
+  margin: 0;
+  font: 800 24px/1 var(--disp);
+  letter-spacing: -.02em;
+}
+
+.brand p {
+  margin: 3px 0 0;
+  font-size: 14px;
+  opacity: .9;
+}
+
+.tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.14);
+  font-size: 14px;
+  font-weight: 700;
+  min-height: 40px;
+}
+
+.pill i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--yellow);
+}
+
+.pill.hum {
+  background: var(--warn-bg);
+  color: var(--warn-ink);
+}
+
+.pill.hum i {
+  background: #C98A00;
+}
+
+.icon-btn {
+  min-width: 40px;
+  min-height: 40px;
+  border-radius: 50%;
+  border: 0;
+  background: rgba(255,255,255,.14);
+  color: #fff;
+  font-size: 18px;
+}

@@ -116,6 +116,7 @@ CREATE TABLE prazo_entrega (
 
 CREATE TABLE politica (
   chave VARCHAR(40) NOT NULL PRIMARY KEY,
+  resumo VARCHAR(80) NOT NULL,
   texto TEXT NOT NULL
 );
 
@@ -125,6 +126,7 @@ CREATE TABLE mensagem_chat (
   papel VARCHAR(10) NOT NULL,
   conteudo TEXT NOT NULL,
   transferido_humano BOOLEAN NOT NULL DEFAULT FALSE,
+  protocolo VARCHAR(12) NULL,
   data_envio TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
   INDEX idx_chat_sessao (sessao_id, mensagem_id)
 );
@@ -146,7 +148,7 @@ VALUES ('seed_dev.sql', 'estoque', 'sql', 'VALIDADO', 2, 0);
 
 INSERT INTO produto (nome_produto, colecao, tamanho, categoria, preco) VALUES
   ('Camisa Algodão Orgânico', 'Flona', 'M', 'Camisetas', 119.90),
-  ('Bermuda Reciclada', 'Upcycling', 'G', 'Calças & Shorts', 149.90);
+  ('Bermuda Reciclada', 'Cerrado', 'G', 'Calças & Shorts', 149.90);
 
 INSERT INTO estoque (quantidade, id_produto, id_fonte) VALUES (45, 1, 1), (12, 2, 1);
 
@@ -155,5 +157,5 @@ INSERT INTO prazo_entrega (regiao_administrativa, prazo_texto) VALUES
   ('Águas Claras', '2 dias úteis'),
   ('Taguatinga', '2 dias úteis');
 
-INSERT INTO politica (chave, texto) VALUES
-  ('troca', 'Prazo de 30 dias após o recebimento. Sem custo para a primeira troca na região do DF.');
+INSERT INTO politica (chave, resumo, texto) VALUES
+  ('troca', '30 dias, sem custo', 'Prazo de 30 dias após o recebimento. Sem custo para a primeira troca na região do DF.');

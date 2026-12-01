@@ -1,0 +1,21 @@
+/* CELULAR E ACESSIBILIDADE */
+
+@media (max-width: 860px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+  .chat {
+    height: calc(100dvh - 150px);
+    min-height: 440px;
+  }
+  header {
+    padding-bottom: 26px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none!important;
+    scroll-behavior: auto!important;
+  }
+}

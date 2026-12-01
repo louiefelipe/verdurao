@@ -1,0 +1,88 @@
+/* PAINEL LATERAL */
+
+aside {
+  display: grid;
+  gap: 16px;
+}
+
+.box {
+  padding: 16px 18px;
+}
+
+.box h2 {
+  margin: 0 0 10px;
+  font: 700 17px var(--disp);
+}
+
+.tests {
+  display: grid;
+  gap: 8px;
+}
+
+.t {
+  text-align: left;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  border-radius: 12px;
+  padding: 12px 14px;
+  min-height: 48px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.t:hover {
+  border-color: var(--green);
+}
+
+.t.w {
+  background: var(--warn-bg);
+  color: var(--warn-ink);
+  border-color: var(--warn-line);
+}
+
+.t.r {
+  background: var(--err-bg);
+  color: var(--err-ink);
+  border-color: transparent;
+}
+
+.dl {
+  margin: 0;
+  display: grid;
+  gap: 6px;
+  font-size: 15px;
+}
+
+.dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px dashed var(--line);
+  padding-bottom: 6px;
+}
+
+.dl dd {
+  margin: 0;
+  font-weight: 700;
+}
+
+details summary {
+  cursor: pointer;
+  font-weight: 700;
+  min-height: 32px;
+}
+
+pre {
+  white-space: pre-wrap;
+  font: 13px/1.5 ui-monospace,Menlo,monospace;
+  background: var(--bg);
+  padding: 12px;
+  border-radius: 10px;
+  margin: 8px 0 0;
+}
+
+.small {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 10px 0 0;
+}

@@ -1,0 +1,12 @@
+/* Ordem importa: tokens primeiro, responsivo por último. */
+@import './tokens.css';
+@import './base.css';
+@import './header.css';
+@import './layout.css';
+@import './chat.css';
+@import './messages.css';
+@import './cards.css';
+@import './composer.css';
+@import './panel.css';
+@import './footer.css';
+@import './responsive.css';

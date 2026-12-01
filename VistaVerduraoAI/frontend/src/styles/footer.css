@@ -1,0 +1,8 @@
+/* RODAPÉ */
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  padding: 0 16px 24px;
+}

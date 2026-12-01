@@ -1,0 +1,58 @@
+/* CHAT: estrutura */
+
+.chat {
+  display: flex;
+  flex-direction: column;
+  height: min(78vh,720px);
+  min-height: 480px;
+  overflow: hidden;
+}
+
+.chat-h {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.chat-h b {
+  font: 700 17px var(--disp);
+}
+
+.chat-h small {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.link {
+  background: none;
+  border: 0;
+  color: var(--green);
+  font-weight: 700;
+  padding: 10px;
+  min-height: 44px;
+  border-radius: 10px;
+  text-decoration: underline;
+}
+
+:root[data-theme="dark"] .link {
+  color: #7BDCA3;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .link {
+    color: #7BDCA3;
+  }
+}
+
+#log {
+  flex: 1;
+  overflow-y: auto;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  scroll-behavior: smooth;
+}

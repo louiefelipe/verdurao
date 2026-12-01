@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="auto">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vista Verdurão – Atendimento</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- CABEÇALHO -->
+<header>
+ <div class="bar">
+  <div class="brand"><div class="logo" aria-hidden="true">🌿</div><div><h1>Vista Verdurão</h1><p>Atendimento do Cerrado para Brasília</p></div></div>
+  <div class="tools">
+   <span id="status" class="pill" role="status"><i></i><span>Assistente ativo</span></span>
+   <button class="icon-btn" id="theme" aria-label="Alternar tema claro e escuro" title="Alternar tema">◐</button>
+  </div>
+ </div>
+</header>
+
+<!-- CONTEÚDO PRINCIPAL -->
+<main>
+   <!-- Chat -->
+ <section class="card chat" aria-label="Conversa com o assistente">
+  <div class="chat-h"><div><b>Fale com a gente</b><small>Estoque, entrega e troca no DF</small></div><button class="link" id="clear">Nova conversa</button></div>
+  <div id="log" role="log" aria-live="polite" aria-label="Mensagens"></div>
+  <div class="banner" id="banner"><span>Você está na fila do atendimento humano.</span><button class="link" id="back">Voltar ao assistente</button></div>
+  <div class="chips" id="chips" aria-label="Sugestões de pergunta"></div>
+  <form id="form" autocomplete="off">
+   <label for="msg" class="sr">Sua pergunta</label>
+   <input id="msg" placeholder="Pergunte sobre estoque, entrega ou troca" maxlength="300" required enterkeyhint="send">
+   <button class="send" type="submit">Enviar</button>
+  </form>
+ </section>
+
+ <!-- Painel lateral: testes e dados -->
+ <aside>
+  <div class="card box">
+   <h2>Testar o assistente</h2>
+   <div class="tests">
+    <button class="t" data-q="Vocês têm camiseta da Coleção Flona em estoque no DF?">Estoque e região</button>
+    <button class="t" data-q="Qual o prazo de entrega para Águas Claras e a política de troca?">Entrega e troca na mesma pergunta</button>
+    <button class="t w" data-q="Vocês vendem tênis de corrida da Nike?">Produto fora do catálogo</button>
+    <button class="t r" data-q="erro_sistema">Simular erro no banco de dados</button>
+   </div>
+  </div>
+  <div class="card box">
+   <h2>Dados que o assistente consulta</h2>
+   <dl class="dl" id="dl"></dl>
+   <details style="margin-top:12px"><summary>Ver regras do Prompt P-03</summary><pre id="prompt"></pre></details>
+   <p class="small" id="prompt-info">Carregando…</p>
+  </div>
+ </aside>
+</main>
+<!-- RODAPÉ -->
+<footer>Residência Porto Digital IV · Squad 36 · Vista Verdurão</footer>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
